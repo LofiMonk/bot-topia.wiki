@@ -1,10 +1,8 @@
 # Welcome to the bot-topia wiki!
 
-# Bot-Topia
+## Bot-Topia is a minecraft bedrock addon.
 
-Welcome! Bot-Topia is an addon that allows you to build bots, craft parts and add them to your bot. 
-You can even craft Bot Chips to program your bots to do jobs for you. This guide will help you with all your bot needs. 
-This is my first addon and is a work in progress. Check MCPEDL.com for updates. Enjoy!         
+### *Mob Greifing must be turned ON for this addon to work. If mob greifing is off the bots cannot plant crops, pick up weapons, etc.         
 
 ![Bot-Topia](https://github.com/drewcifer/bot-topia/blob/main/BP%20Bot-Topia/pack_icon.png)
 
